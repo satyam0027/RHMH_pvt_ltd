@@ -614,6 +614,18 @@
   max-width: none;
 }
 
+.page-video-production .vp-prose a {
+  color: #9a3412 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.16em;
+  cursor: pointer;
+}
+
+.page-video-production .vp-prose a:hover {
+  color: #7c2d12 !important;
+}
+
 @media (max-width: 767px) {
   .page-video-production .vp-prose,
   .page-video-production .vp-highlights,

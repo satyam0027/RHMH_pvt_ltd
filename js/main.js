@@ -1157,7 +1157,9 @@ document.addEventListener("DOMContentLoaded", () => {
       return collected;
     };
 
-    if (el.querySelector(".text-gradient, .hero-highlight")) {
+    // Keep real links. The plain textContent path below would delete <a> tags,
+    // so "Video Production Company" looked like text and did not navigate.
+    if (el.querySelector(".text-gradient, .hero-highlight, a")) {
       const collected = [];
       const walk = (node) => {
         if (node.nodeType === Node.TEXT_NODE) {
