@@ -1,163 +1,265 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
   <url>
-    <loc>https://www.redhotmediahouse.com/</loc>
+       <loc>https://www.redhotmediahouse.com/</loc>
+       <lastmod>2026-12-05T09:01:12+00:00</lastmod>
+       <priority>1.0000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/about</loc>
+       <loc>https://www.redhotmediahouse.com/about</loc>
+       <lastmod>2026-12-09T07:33:36+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/contact</loc>
+       <loc>https://www.redhotmediahouse.com/services</loc>
+       <lastmod>2026-12-10T05:08:01+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/services</loc>
+       <loc>https://www.redhotmediahouse.com/services-seo</loc>
+       <lastmod>2026-12-10T05:08:01+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/services-seo</loc>
+       <loc>https://www.redhotmediahouse.com/services-smm</loc>
+       <lastmod>2026-12-10T05:08:02+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/services-smm</loc>
+       <loc>https://www.redhotmediahouse.com/services-web</loc>
+       <lastmod>2026-12-10T05:08:02+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/services-web</loc>
+       <loc>https://www.redhotmediahouse.com/services-ppc</loc>
+       <lastmod>2026-12-10T05:08:02+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/services-ppc</loc>
+       <loc>https://www.redhotmediahouse.com/services-performance-marketing</loc>
+       <lastmod>2026-12-10T05:08:02+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/services-performance-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/services-video-production</loc>
+       <lastmod>2026-12-10T05:08:02+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/services-video-production</loc>
+       <loc>https://www.redhotmediahouse.com/industries</loc>
+       <lastmod>2026-12-10T05:08:02+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/industries</loc>
+       <loc>https://www.redhotmediahouse.com/real-estate-marketing</loc>
+       <lastmod>2026-12-10T05:08:02+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/real-estate-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/healthcare-marketing</loc>
+       <lastmod>2026-12-10T05:08:03+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/healthcare-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/fmcg-marketing</loc>
+       <lastmod>2026-12-10T05:08:03+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/fmcg-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/textile-marketing</loc>
+       <lastmod>2026-12-10T05:08:03+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/textile-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/education-marketing</loc>
+       <lastmod>2026-12-10T05:08:03+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/education-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/case-studies</loc>
+       <lastmod>2026-12-10T05:08:03+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/manufacturing-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/blog</loc>
+       <lastmod>2026-12-10T05:08:03+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/hospital-marketing</loc>
+       <loc>https://www.redhotmediahouse.com/contact</loc>
+       <lastmod>2026-12-09T07:33:36+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/case-studies</loc>
+       <loc>https://www.redhotmediahouse.com/manufacturing-marketing</loc>
+       <lastmod>2026-12-10T05:08:03+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog</loc>
+       <loc>https://www.redhotmediahouse.com/privacy-policy</loc>
+       <lastmod>2026-12-10T05:08:04+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/digital-marketing-services-delhi-ncr</loc>
+       <loc>https://www.redhotmediahouse.com/terms-and-conditions</loc>
+       <lastmod>2026-12-10T05:08:04+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/digital-marketing-services-mumbai</loc>
+       <loc>https://www.redhotmediahouse.com/refund-cancellation-policy</loc>
+       <lastmod>2026-12-10T05:08:04+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/best-digital-marketing-agency-dubai-uae</loc>
+       <loc>https://www.redhotmediahouse.com/service-delivery-policy</loc>
+       <lastmod>2026-12-10T05:08:04+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/best-digital-marketing-company-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/digital-marketing-services-delhi-ncr</loc>
+       <lastmod>2026-12-10T05:08:04+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/best-digital-marketing-agency-california</loc>
+       <loc>https://www.redhotmediahouse.com/digital-marketing-services-mumbai</loc>
+       <lastmod>2026-12-10T05:08:04+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/performance-marketing-generate-quality-leads-noida</loc>
+       <loc>https://www.redhotmediahouse.com/best-digital-marketing-agency-dubai-uae</loc>
+       <lastmod>2026-12-10T05:08:04+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/best-digital-marketing-agency-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/best-digital-marketing-company-in-noida</loc>
+       <lastmod>2026-12-10T05:08:05+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/seo-services-company-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/best-digital-marketing-agency-california</loc>
+       <lastmod>2026-12-10T05:08:05+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/performance-marketing-company-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/performance-marketing-company-noida</loc>
+       <lastmod>2026-11-28T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/digital-marketing-agency-noida-sec-63-startups</loc>
+       <loc>https://www.redhotmediahouse.com/blog/google-ads-agency-in-noida</loc>
+       <lastmod>2026-10-26T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/top-10-best-digital-marketing-agencies-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/professional-video-production-company-in-noida</loc>
+       <lastmod>2026-09-28T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/best-digital-marketing-agency-in-noida-sec-63</loc>
+       <loc>https://www.redhotmediahouse.com/blog/seo-services-company-in-noida</loc>
+       <lastmod>2026-12-04T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/google-ads-agency-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/digital-marketing-agency-noida-sec-63-startups</loc>
+       <lastmod>2026-11-20T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/best-intellectual-property-services-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/top-10-best-digital-marketing-agencies-in-noida</loc>
+       <lastmod>2026-11-10T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/top-digital-marketing-companies-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/best-digital-marketing-agency-in-noida-sec-63</loc>
+       <lastmod>2026-11-02T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/digital-marketing-services-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/best-intellectual-property-services-in-noida</loc>
+       <lastmod>2026-10-22T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/professional-video-production-company-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/top-digital-marketing-companies-in-noida</loc>
+       <lastmod>2026-10-12T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/ai-search-seo-noida-2026</loc>
+       <loc>https://www.redhotmediahouse.com/blog/digital-marketing-services-in-noida</loc>
+       <lastmod>2026-10-05T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/digital-marketing-company-in-pune</loc>
+       <loc>https://www.redhotmediahouse.com/blog/ai-search-seo-noida-2026</loc>
+       <lastmod>2026-09-24T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/noidas-best-performance-marketing-agency</loc>
+       <loc>https://www.redhotmediahouse.com/blog/digital-marketing-company-in-pune</loc>
+       <lastmod>2026-09-15T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/top-10-healthcare-marketing-agencies-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/noidas-best-performance-marketing-agency</loc>
+       <lastmod>2026-09-08T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/top-10-performance-marketing-agencies-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/top-10-healthcare-marketing-agencies-in-noida</loc>
+       <lastmod>2026-09-03T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/google-business-profile-not-showing-on-google-maps</loc>
+       <loc>https://www.redhotmediahouse.com/blog/top-10-performance-marketing-agencies-in-noida</loc>
+       <lastmod>2026-08-24T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/top-10-digital-marketing-strategies-small-businesses-fremont-ca</loc>
+       <loc>https://www.redhotmediahouse.com/blog/google-business-profile-not-showing-on-google-maps</loc>
+       <lastmod>2026-08-22T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/performance-marketing-agency-uae-questions-to-ask</loc>
+       <loc>https://www.redhotmediahouse.com/blog/top-10-digital-marketing-strategies-small-businesses-fremont-ca</loc>
+       <lastmod>2026-08-17T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/google-ads-vs-seo-which-is-better</loc>
+       <loc>https://www.redhotmediahouse.com/blog/performance-marketing-agency-uae-questions-to-ask</loc>
+       <lastmod>2026-08-10T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/digital-marketing-agency-in-california</loc>
+       <loc>https://www.redhotmediahouse.com/blog/google-ads-vs-seo-which-is-better</loc>
+       <lastmod>2026-08-04T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/real-estate-ads-services-in-noida</loc>
+       <loc>https://www.redhotmediahouse.com/blog/digital-marketing-agency-in-california</loc>
+       <lastmod>2026-07-31T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/blog/how-to-choose-digital-marketing-agency-india-2026</loc>
+       <loc>https://www.redhotmediahouse.com/blog/real-estate-ads-services-in-noida</loc>
+       <lastmod>2026-07-23T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/privacy-policy</loc>
+       <loc>https://www.redhotmediahouse.com/blog/how-to-choose-digital-marketing-agency-india-2026</loc>
+       <lastmod>2026-07-12T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/terms-and-conditions</loc>
+       <loc>https://www.redhotmediahouse.com/blog/best-digital-marketing-agency-in-noida</loc>
+       <lastmod>2026-07-03T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://www.redhotmediahouse.com/refund-cancellation-policy</loc>
-  </url>
-  <url>
-    <loc>https://www.redhotmediahouse.com/service-delivery-policy</loc>
+       <loc>https://www.redhotmediahouse.com/blog/performance-marketing-generate-quality-leads-noida</loc>
+       <lastmod>2026-06-25T04:30:00+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
 </urlset>
-
